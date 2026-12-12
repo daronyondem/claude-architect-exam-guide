@@ -2230,14 +2230,14 @@ D. Log all outbound emails and audit them weekly.
 
 ### Official Anthropic Documentation
 
-- [Messages API examples](https://platform.claude.com/docs/en/api/messages-examples) - Stateless Messages API and conversation-history structure.
-- [Tool use with Claude](https://platform.claude.com/docs/en/docs/agents-and-tools/tool-use/overview) - Tool-use concepts, pricing/token implications, and examples.
-- [Define tools](https://platform.claude.com/docs/en/docs/agents-and-tools/tool-use/implement-tool-use) - Tool definitions, descriptions, schemas, and `tool_choice`.
-- [Structured outputs](https://platform.claude.com/docs/en/docs/build-with-claude/structured-outputs) - JSON structured outputs and strict tool use.
-- [Batch processing](https://platform.claude.com/docs/en/docs/build-with-claude/batch-processing) - Message Batches API, asynchronous processing, cost trade-offs.
-- [Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) - Current model tiers, context windows, and output limits.
+- [Messages API examples](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) - Stateless Messages API and conversation-history structure.
+- [Tool use with Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) - Tool-use concepts, pricing/token implications, and examples.
+- [Define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools) - Tool definitions, descriptions, schemas, and `tool_choice`.
+- [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) - JSON structured outputs and strict tool use.
+- [Batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) - Message Batches API, asynchronous processing, cost trade-offs.
+- [Models overview](https://platform.claude.com/docs/en/models/overview) - Current model tiers, context windows, and output limits.
 - [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) - Cache breakpoints, the prefix-match rule, TTLs, and cost mechanics.
-- [Adaptive thinking](https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking) - How current models decide when and how much to reason.
+- [Adaptive thinking](https://platform.claude.com/docs/en/build-with-claude/thinking-steering-and-cost) - How current models decide when and how much to reason.
 - [Effort](https://platform.claude.com/docs/en/build-with-claude/effort) - Scaling reasoning depth and token spend per request.
 - [Streaming](https://platform.claude.com/docs/en/build-with-claude/streaming) - Server-sent events and incremental output handling.
 - [Handling stop reasons](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons) - What each `stop_reason` means and how to respond.
@@ -2247,17 +2247,17 @@ D. Log all outbound emails and audit them weekly.
 - [Token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) - Exact pre-request token counts for budgeting.
 - [Code execution tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool) - Server-side tool execution in a managed sandbox.
 - [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/skills) - Skill structure, `SKILL.md`, and progressive loading.
-- [Long context prompting tips](https://platform.claude.com/docs/en/docs/build-with-claude/prompt-engineering/long-context-tips) - Prompt structure for long documents and retrieval-heavy tasks.
-- [Citations](https://platform.claude.com/docs/en/docs/build-with-claude/citations) - Source-grounded responses and citation constraints.
+- [Long context prompting tips](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#long-context-prompting) - Prompt structure for long documents and retrieval-heavy tasks.
+- [Citations](https://platform.claude.com/docs/en/build-with-claude/citations) - Source-grounded responses and citation constraints.
 - [Claude Code CLI reference](https://code.claude.com/docs/en/cli-reference) - `--continue`, `--resume`, `--session-id`, output formats, and permission modes.
 - [Agent SDK sessions](https://code.claude.com/docs/en/agent-sdk/sessions) - Continue, resume, fork, and session persistence behavior.
-- [Claude Code common workflows](https://code.claude.com/docs/en/tutorials) - Plan mode, sessions, worktrees, subagents, and automation workflows.
+- [Claude Code common workflows](https://code.claude.com/docs/en/common-workflows) - Plan mode, sessions, worktrees, subagents, and automation workflows.
 - [Claude Code memory](https://code.claude.com/docs/en/memory) - `CLAUDE.md`, `.claude/rules/` with `paths:` frontmatter, auto memory, `/memory`, `claudeMdExcludes`, and managed-policy `CLAUDE.md`.
-- [Claude Code slash commands](https://code.claude.com/docs/en/slash-commands) - Built-in and custom slash commands.
+- [Claude Code slash commands](https://code.claude.com/docs/en/commands) - Built-in and custom slash commands.
 - [Claude Code hooks](https://code.claude.com/docs/en/hooks) - `PreToolUse`, hook outputs, and blocking behavior.
 - [Claude Code security](https://code.claude.com/docs/en/security) - Permission model, trust boundaries, and prompt-injection protections.
 - [Claude Code MCP](https://code.claude.com/docs/en/mcp) - MCP server scopes and configuration in Claude Code.
-- [Claude Agent SDK overview](https://code.claude.com/docs/en/sdk) - Programmable agents with built-in tools, hooks, sessions, MCP, and subagents.
+- [Claude Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview) - Programmable agents with built-in tools, hooks, sessions, MCP, and subagents.
 - [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) - Subagent contexts, tool limits, and configuration.
 
 ### MCP Documentation
@@ -2270,6 +2270,6 @@ D. Log all outbound emails and audit them weekly.
 
 ### Anthropic Engineering and Courses
 
-- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) - Agentic workflow patterns and when to use them.
+- [Building effective agents](https://www.anthropic.com/research/building-effective-agents) - Agentic workflow patterns and when to use them.
 - [Claude Code best practices](https://code.claude.com/docs/en/best-practices) - Practical development workflow guidance.
-- [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) - Implementation examples for tool use, extraction, and workflows.
+- [Anthropic Cookbook](https://github.com/anthropics/claude-cookbooks) - Implementation examples for tool use, extraction, and workflows.
